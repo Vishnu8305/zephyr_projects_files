@@ -1,0 +1,32 @@
+/ {
+    leds {
+        compatible = "gpio-leds";
+
+        led0: led0 {
+            gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;   /* onboard LED on many DevKitC; change if needed */
+            label = "LED0";
+        };
+
+        led1: led1 {
+            gpios = <&gpio0 4 GPIO_ACTIVE_HIGH>;
+            label = "LED1";
+        };
+
+        led2: led2 {
+            gpios = <&gpio0 16 GPIO_ACTIVE_HIGH>;
+            label = "LED2";
+        };
+
+        led3: led3 {
+            gpios = <&gpio0 17 GPIO_ACTIVE_HIGH>;
+            label = "LED3";
+        };
+    };
+
+    aliases {
+        led0 = &led0;
+        led1 = &led1;
+        led2 = &led2;
+        led3 = &led3;
+    };
+};
